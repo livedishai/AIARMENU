@@ -1,0 +1,6 @@
+{
+  "name": "Lumina AR Dine - 3D Menu & Dining System",
+  "description": "Next-generation AR 3D restaurant menu with real-time lighting, interactive nutritional overlays, integrated bill splitting & payment, local table reservations, and live sync for kitchen and staff operations.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

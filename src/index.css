@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .geo-grid {
+    background-size: 24px 24px;
+    background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                      linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  }
+  .geo-glow-cyan {
+    box-shadow: 0 0 25px -5px rgba(6, 182, 212, 0.25);
+  }
+  .geo-glow-teal {
+    box-shadow: 0 0 25px -5px rgba(20, 184, 166, 0.25);
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
